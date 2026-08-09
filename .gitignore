@@ -7,3 +7,4 @@ __pycache__/
 *.spec
 build_command_note.txt
 scrap/
+run.sh
