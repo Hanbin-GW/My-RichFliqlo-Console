@@ -31,7 +31,7 @@ class ClockDisplay(Static):
             now = datetime.now()
 
             date_str = now.strftime("%Y-%m-%d")
-            time_str = now.strftime("%H:%M:%S")
+            time_str = now.strftime("%H : %M : %S")
 
             big_text = self.figlet_big.renderText(time_str)
             standard_date = self.figlet_standard.renderText(date_str)
