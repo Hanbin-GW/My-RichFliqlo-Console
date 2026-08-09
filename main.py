@@ -18,8 +18,10 @@ class ClockDisplay(Static):
 
       def __init__(self, *args, **kwargs) -> None:
             super().__init__(*args, **kwargs)
-            self.figlet_big = Figlet(font="big")
-            self.figlet_standard = Figlet(font="standard") 
+            # self.figlet_big = Figlet(font="banner3-D")
+            self.figlet_big = Figlet(font="colossal")
+            # self.figlet_standard = Figlet(font="colossal")
+            self.figlet_standard = Figlet(font="future") 
 
       def on_mount(self) -> None:
             self.update_clock()
@@ -29,7 +31,7 @@ class ClockDisplay(Static):
             now = datetime.now()
 
             date_str = now.strftime("%Y-%m-%d")
-            time_str = now.strftime("%H:%M:%S").replace(":", " : ")
+            time_str = now.strftime("%H:%M:%S")
 
             big_text = self.figlet_big.renderText(time_str)
             standard_date = self.figlet_standard.renderText(date_str)
@@ -58,6 +60,9 @@ class MiniConsoleApp(App):
       #clock {
             height: 1fr;
             content-align: center middle;
+            text-align: center;
+            padding: 0;
+            overflow: hidden;
             border: solid white;
       }
 
