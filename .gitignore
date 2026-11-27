@@ -8,3 +8,4 @@ __pycache__/
 build_command_note.txt
 scrap/
 run.sh
+.DS_Store
